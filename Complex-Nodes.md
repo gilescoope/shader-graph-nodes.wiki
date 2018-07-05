@@ -1,5 +1,6 @@
 
-| ------------- |:-------------:|
-| col 3 is      | right-aligned |
-| col 2 is      | centered      |
-| zebra stripes | are neat      |
+| Tables        |  Cool  |
+| ------------- | -----:|
+| col 3 is      | $1600 |
+| col 2 is      |    $12 |
+| zebra stripes |    $1 |
